@@ -88,7 +88,7 @@
     "sinon": "^1.17.5",
     "sinon-chai": "2.8.0",
     "snazzy": "^5.0.0",
-    "three-mh": "github:urth-inc/three.js#63243c0b6b6192ba96e8d8add09f02fd162225a1",
+    "three-mh": "github:urth-inc/three.js#7bb2f1bcd87680bc4fabccff3ff9c4072426b6ed",
     "too-wordy": "ngokevin/too-wordy",
     "uglifyjs": "^2.4.10",
     "write-good": "^0.9.1"
