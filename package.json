@@ -17,9 +17,6 @@
     "ghpages": "ghpages -p gh-pages/",
     "lint": "semistandard -v | snazzy",
     "lint:fix": "semistandard --fix",
-    "precommit": "npm run lint",
-    "prepush": "node scripts/testOnlyCheck.js",
-    "prerelease": "cross-env node scripts/release.js 1.0.2 1.0.3",
     "start": "npm run dev",
     "start:https": "cross-env SSL=true npm run dev",
     "test": "karma start ./tests/karma.conf.js",
@@ -87,13 +84,13 @@
     "sinon": "^1.17.5",
     "sinon-chai": "2.8.0",
     "snazzy": "^5.0.0",
-    "three": "^0.141.0",
+    "three": "^0.165.0",
     "too-wordy": "ngokevin/too-wordy",
     "uglifyjs": "^2.4.10",
     "write-good": "^0.9.1"
   },
   "peerDependencies": {
-    "three": "^0.141.0",
+    "three": "^0.165.0",
     "bitecs": "^0.3.38"
   },
   "link": true,
